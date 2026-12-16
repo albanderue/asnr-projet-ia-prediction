@@ -1,10 +1,11 @@
-# Régression sur petit jeu de données : exploration, validation et SVR avec Optuna
+# Projet IA pour l'ASNR : prédiction sur un petit jeu de données
 
-Démonstration d'une démarche de régression sur un **petit tableau (200 lignes)** dont la cible est positive et très asymétrique.
+Projet réalisé dans le cadre du pôle projet IA de CentraleSupélec, pour le client **ASNR**.
+Objectif : prédire une grandeur à partir d'un **petit tableau (environ 200 lignes)**, avec des réseaux de neurones et des algorithmes génétiques, puis expliquer les prédictions.
 
-> **À propos des données.** Ce dépôt est tiré d'un projet académique dont les données sont confidentielles et ne peuvent pas être publiées.
-> Le notebook reproduit la **méthode** sur un jeu de données **synthétique** (`src/generate_data.py`), avec des variables anonymisées.
-> Les chiffres affichés décrivent donc ce jeu fictif et ne disent rien du projet d'origine.
+> **À propos des données.** Les données du projet sont confidentielles et ne peuvent pas être publiées.
+> Ce dépôt présente donc la **méthode** sur un jeu de données **synthétique** (`src/generate_data.py`), avec des variables anonymisées.
+> Les chiffres affichés décrivent ce jeu fictif et ne disent rien des résultats du projet.
 
 ## Ce que montre le notebook
 
